@@ -1,0 +1,251 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+}
+/* 1. LOOP COLOR CHANGE FOR TITLE BAR */
+.title-bar {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    animation: titleColor 3s infinite alternate;
+}
+@keyframes titleColor {
+    0% { background-color: #0044ff; }
+    100% { background-color: #000000; }
+}
+.carousel-item img {
+    width: 100%;
+    height: 400px; /* Set a fixed height for all images */
+    object-fit: cover; /* Maintain aspect ratio without layout shift */
+}
+/* Navbar */
+.navbar {
+    background-color: black;
+}
+/* Force Active Menu Style */
+.navbar-nav .nav-link.active {
+    background-color: #0066ff !important;
+    color: #ffffff !important;
+    padding: 6px 18px !important;
+    border-radius: 20px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 0 8px rgba(0, 102, 255, 0.6);
+}
+/* Normal Links */
+.navbar-nav .nav-link {
+    color: #bdbdbd !important;
+    transition: 0.2s ease-in-out;
+}
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+}
+/* Keep modal always above everything */
+/* Keep the backdrop slightly dark */
+.modal-backdrop.show {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+    opacity: 1 !important;
+}
+
+/* Modal box UI */
+#profileModal .modal-content {
+    background-color: #ffffff !important;
+    opacity: 1 !important;
+    border-radius: 12px !important;
+    z-index: 99999 !important;
+}
+
+/* Ensuring modal is above everything */
+#profileModal {
+    z-index: 999999 !important;
+}
+
+/* Fix so Navbar items stay visible */
+.navbar, .navbar * {
+    z-index: 100000 !important;
+}
+/* Popup Box */
+#notifyBox {
+    display: none;
+    background-color: #0044ff;
+    padding: 15px;
+    color: white;
+    border-radius: 10px;
+    width: 450px;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    z-index: 1000;
+    animation: textColorLoop 2s infinite alternate;
+}
+/* 2. LOOP COLOR CHANGE FOR POPUP TEXT */
+@keyframes textColorLoop {
+    0% { color: #ffffff; }
+    100% { color: #000000; }
+}
+
+/* Notification Icon */
+.notify-icon {
+    cursor: pointer;
+}
+.navbar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        background: #000;
+        position: relative;
+        z-index: 100;
+    }
+
+    .nav-center {
+        margin: 0 auto;
+    }
+
+    .nav-center a {
+        color: white;
+        margin: 0 12px;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    label[for="notifyToggle"] {
+        cursor: pointer;
+        font-size: 20px;
+        color: white;
+        margin-left: 20px;
+    }
+
+    #notifyToggle {
+        display: none;
+    }
+
+    /* Notification Box */
+    .notification-box {
+        width: 40%;
+        background: #007BFF;
+        padding: 15px;
+        border-radius: 10px;
+        position: absolute;
+        top: 60px;
+        right: 70px;
+        display: none;
+        animation: fadeIn .4s;
+    }
+
+    #notifyToggle:checked ~ .notification-box {
+        display: block;
+    }
+
+    /* Close Button */
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 12px;
+        cursor: pointer;
+        font-size: 22px;
+        color: black;
+        font-weight: bold;
+    }
+
+    /* Close using checkbox */
+    #notifyToggle:checked + .notification-box .close-btn {
+        display: block;
+    }
+
+    /* Blinking text color */
+    .blink-text {
+        animation: blinkColor 2s infinite alternate;
+    }
+
+    @keyframes blinkColor {
+        0% { color: white; }
+        100% { color: black; }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+.footer {
+      background: #000;
+      color: #fff;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: #fff;
+    }
+    .footer .footer-logo img {
+      width: 60px;
+    }
+    .footer .footer-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer .footer-desc {
+      font-size: 0.9rem;
+      color: #ddd;
+      margin-top: 8px;
+    }
+    .footer .footer-nav h6 {
+      font-weight: 600;
+      color: #fff;
+    }
+    .footer .footer-nav li {
+      margin: 6px 0;
+    }
+    .footer .social-icons a {
+      font-size: 1.3rem;
+      margin: 0 8px;
+      color: #ccc;
+    }
+    .footer .social-icons a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      border-top: 1px solid #444;
+      margin-top: 25px;
+      padding-top: 15px;
+      font-size: 0.85rem;
+      text-align: center;
+      color: #999;
+    }
+
+.event-card {
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    }
+    .event-card img {
+        width: 100%;
+        height: 130px;
+        object-fit: cover;
+    }
+    .calendar-box {
+        background: #0057FF;
+        border-radius: 20px;
+        color: #fff;
+        padding: 20px;
+    }
+    .calendar-box .active-date {
+        border: 2px solid #fff;
+        border-radius: 50%;
+        padding: 5px 10px;
+    }
+    .view-btn {
+        background: #fff;
+        border-radius: 8px;
+        color: #0057FF;
+        border: 0;
+        padding: 7px 25px;
+        font-weight: 600;
+        margin-top: 10px;
+    }    

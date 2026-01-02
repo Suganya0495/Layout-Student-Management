@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+<!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href='fonts.googleapis.com' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" href="CSS/Event.css">
+</head>
+<body>
+<!-- Navbar -->
+<div class="title-bar">
+  Comprehensive student management system
+</div>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark px-4">
+  <div class="container-fluid">
+<!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/2.png" width="45" height="45" class="rounded-circle me-2">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+<div class="collapse navbar-collapse" id="navbarMenu">
+<!-- Centered Menu -->
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="Dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="Course.html">Course</a></li>
+        <li class="nav-item"><a class="nav-link" href="Session.html">Sessions</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Event.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+      </ul>
+<!-- Right Side Icons -->
+<div class="d-flex align-items-center gap-3">
+<!-- Notification Bell -->
+  <span class="notify-icon" id="notifyBtn">
+    <i class="bi bi-bell fs-4 text-white"></i>
+  </span>
+<!-- Ravi Button to Open Popup Modal -->
+  <button class="btn btn-primary px-3 p-1 border-0 d-flex g-3"
+          data-bs-toggle="modal"
+          data-bs-target="#profileModal">
+          <img src="images/3.png" alt="Profile" width="35" height="35" class="rounded-circle me-3">
+   <div class="mt-1">Ravi</div> 
+  </button>
+  <!-- Profile Popup Modal -->
+<div class="modal fade" id="profileModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+<div class="modal-header border-0">
+        <h5 class="modal-title w-100 text-center">Register Free !</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+<div class="modal-body text-center">
+        <input type="email" class="form-control mb-3"
+               placeholder="amjlann@gmail.com" style="border-radius:10px;">
+        <input type="password" class="form-control mb-3"
+               placeholder="••••••••" style="border-radius:10px;">
+
+        <a href="Home.html" class="btn btn-primary w-100 mb-2">
+  Login
+</a><hr>
+        <a href="#" class="small text-decoration-none">
+           Forget your password?
+        </a>
+      </div></div></div></div></div></div>
+        </nav>
+<!-- Notification Popup -->
+<div id="notifyBox">
+    <strong>Attendance Alert:</strong><br>
+    "Your attendance has fallen below 75%. Please attend upcoming classes regularly."<br><br>
+    <strong>Event Notification:</strong><br>
+    "Cultural Fest 2025 registrations are now open! Join before Nov 10th."<br>
+    <span class="btn-close float-end mt-1" id="closeBtn"></span>
+</div>
+<script>
+// Notification Toggle Functionality
+document.querySelector(".notify-icon").addEventListener("click", function() {
+    let box = document.getElementById("notifyBox");
+    box.style.display = box.style.display === "block" ? "none" : "block";
+});
+// Close Button
+document.getElementById("closeBtn").addEventListener("click", function() {
+    document.getElementById("notifyBox").style.display = "none";
+});
+</script><br>
+<div class="container py-4">
+    <div class="row g-4">
+<!-- Event Cards -->
+        <div class="col-lg-8">
+            <div class="row g-4">
+<div class="col-md-6">
+                    <div class="event-card p-2">
+                        <img src="images/14.png">
+                        <div class="p-2">
+                            <h6 class="fw-bold">Science Exhibition 2025</h6>
+                            <small>March, 14 2025</small><br>
+                            <small>10:00 AM - 4:00 PM</small>
+                        </div></div></div>
+<div class="col-md-6">
+                    <div class="event-card p-2">
+                        <img src="images/16.png">
+                        <div class="p-2">
+                            <h6 class="fw-bold">Science Exhibition 2025</h6>
+                            <small>March, 14 2025</small><br>
+                            <small>10:00 AM - 4:00 PM</small>
+                        </div></div> </div>
+<div class="col-md-6">
+                    <div class="event-card p-2">
+                        <img src="images/19.png">
+                        <div class="p-2">
+                            <h6 class="fw-bold">Science Exhibition 2025</h6>
+                            <small>March, 14 2025</small><br>
+                            <small>10:00 AM - 4:00 PM</small>
+                        </div></div></div>
+<div class="col-md-6">
+                    <div class="event-card p-2">
+                        <img src="images/21.png">
+                        <div class="p-2">
+                            <h6 class="fw-bold">Science Exhibition 2025</h6>
+                            <small>March, 14 2025</small><br>
+                            <small>10:00 AM - 4:00 PM</small>
+                        </div></div></div></div></div>
+<!-- Calendar Box -->
+        <div class="col-lg-4">
+            <div class="calendar-box text-center">
+                <div class="d-flex justify-content-between mb-2">
+                    <span><b>&lt;</b></span>
+                    <span><b>April 2025</b></span>
+                    <span><b>&gt;</b></span>
+                </div>
+<div class="d-grid" style="grid-template-columns: repeat(7,1fr); gap:5px;">
+                    <small>Sun</small><small>Mon</small><small>Tue</small><small>Wed</small><small>Thu</small><small>Fri</small><small>Sat</small>
+<span>1</span>
+                    <span class="active-date">2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                    <span>11</span>
+                    <span>12</span>
+                    <span>13</span>
+                    <span>14</span>
+                    <span>15</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>18</span>
+                    <span>19</span>
+                    <span>20</span>
+                    <span>21</span>
+                    <span>22</span>
+                    <span>23</span>
+                    <span>24</span>
+                    <span>25</span>
+                    <span>26</span>
+                    <span>27</span>
+                    <span>28</span>
+                    <span>29</span>
+                    <span>30</span>
+                    <span>31</span>
+                </div>
+<a href="View.html"> <button class="view-btn mt-3">View All Events</button></a>
+            </div></div></div></div>
+<footer class="footer">
+  <div class="container">
+    <div class="row align-items-start">
+<!-- Logo + Description -->
+      <div class="col-lg-3 col-md-6 mb-4 d-flex align-items-start">
+        <div class="footer-logo me-2">
+          <img src="images/2.png" alt="EduManage Logo">
+        </div>
+        <div>
+          <div class="footer-title">EduManage</div>
+          <div class="footer-desc">
+            Modern student management system for educational institutions.
+          </div></div></div>
+<!-- Navigation Columns -->
+      <div class="col-lg-3 col-md-6 mb-4 footer-nav">
+        <h6>Home</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Event</a></li>
+        </ul>
+      </div>
+<div class="col-lg-3 col-md-6 mb-4 footer-nav">
+        <h6>Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+<!-- Social Icons -->
+      <div class="col-lg-3 col-md-6 mb-4 text-lg-end text-md-start">
+        <h6 class="me-5">Follow Us On :</h6>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-google"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </div></div></div>
+<div class="footer-bottom">
+      © 2025 EduManage. All rights reserved.
+    </div></div></footer>
+    <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap Icons CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</body>
+</html>

@@ -1,0 +1,403 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+/* 1. LOOP COLOR CHANGE FOR TITLE BAR */
+.title-bar {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    animation: titleColor 3s infinite alternate;
+}
+@keyframes titleColor {
+    0% { background-color: #0044ff; }
+    100% { background-color: #000000; }
+}
+.carousel-item img {
+    width: 100%;
+    height: 400px; /* Set a fixed height for all images */
+    object-fit: cover; /* Maintain aspect ratio without layout shift */
+}
+/* Navbar */
+.navbar {
+    background-color: black;
+}
+/* Force Active Menu Style */
+.navbar-nav .nav-link.active {
+    background-color: #0066ff !important;
+    color: #ffffff !important;
+    padding: 6px 18px !important;
+    border-radius: 20px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 0 8px rgba(0, 102, 255, 0.6);
+}
+/* Normal Links */
+.navbar-nav .nav-link {
+    color: #bdbdbd !important;
+    transition: 0.2s ease-in-out;
+}
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+}
+/* Keep modal always above everything */
+/* Keep the backdrop slightly dark */
+.modal-backdrop.show {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+    opacity: 1 !important;
+}
+
+/* Modal box UI */
+#profileModal .modal-content {
+    background-color: #ffffff !important;
+    opacity: 1 !important;
+    border-radius: 12px !important;
+    z-index: 99999 !important;
+}
+
+/* Ensuring modal is above everything */
+#profileModal {
+    z-index: 999999 !important;
+}
+
+/* Fix so Navbar items stay visible */
+.navbar, .navbar * {
+    z-index: 100000 !important;
+}
+/* Popup Box */
+#notifyBox {
+    display: none;
+    background-color: #0044ff;
+    padding: 15px;
+    color: white;
+    border-radius: 10px;
+    width: 450px;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    z-index: 1000;
+    animation: textColorLoop 2s infinite alternate;
+}
+/* 2. LOOP COLOR CHANGE FOR POPUP TEXT */
+@keyframes textColorLoop {
+    0% { color: #ffffff; }
+    100% { color: #000000; }
+}
+
+/* Notification Icon */
+.notify-icon {
+    cursor: pointer;
+}
+
+    .search-box {
+        border-radius: 25px;
+        border: 1px solid #ccc;
+    }
+    .search-box input {
+        border: none;
+        outline: none;
+        padding-left: 15px;
+    }
+    .search-button {
+        border: none;
+        background: none;
+        margin-right: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        background: #000;
+        position: relative;
+        z-index: 100;
+    }
+
+    .nav-center {
+        margin: 0 auto;
+    }
+
+    .nav-center a {
+        color: white;
+        margin: 0 12px;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    label[for="notifyToggle"] {
+        cursor: pointer;
+        font-size: 20px;
+        color: white;
+        margin-left: 20px;
+    }
+
+    #notifyToggle {
+        display: none;
+    }
+
+    /* Notification Box */
+    .notification-box {
+        width: 40%;
+        background: #007BFF;
+        padding: 15px;
+        border-radius: 10px;
+        position: absolute;
+        top: 60px;
+        right: 70px;
+        display: none;
+        animation: fadeIn .4s;
+    }
+
+    #notifyToggle:checked ~ .notification-box {
+        display: block;
+    }
+
+    /* Close Button */
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 12px;
+        cursor: pointer;
+        font-size: 22px;
+        color: black;
+        font-weight: bold;
+    }
+
+    /* Close using checkbox */
+    #notifyToggle:checked + .notification-box .close-btn {
+        display: block;
+    }
+
+    /* Blinking text color */
+    .blink-text {
+        animation: blinkColor 2s infinite alternate;
+    }
+
+    @keyframes blinkColor {
+        0% { color: white; }
+        100% { color: black; }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+.search-input {
+      max-width: 450px;
+    }
+    .features-section {
+      background: #0066FF;
+      color: #fff;
+      padding: 4rem 0;
+      clip-path: polygon(0 5%, 100% 0, 100% 95%, 0 100%);
+    }
+    .feature-card{
+    background:#fff;
+    border-radius:18px;
+    padding:30px 20px;
+    color:#000;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);}
+    .feature-card svg {
+      width: 32px;
+      height: 32px;
+      color: #0066FF;
+    }
+  
+     .feature-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 180px;
+    transition: .3s ease;
+    color: #000; /* Added FIX */
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+.feature-card i {
+    font-size: 34px;
+    color: #0660ff;
+}
+
+        .hero-buttons .btn-primary {
+            background-color: #0660ff;
+            border: none;
+            padding: 10px 20px;
+        }
+        .hero-buttons .btn-outline-primary {
+            border: 2px solid #0660ff;
+            color: #0660ff;
+            padding: 10px 20px;
+        }
+        .hero-buttons .btn-outline-primary:hover {
+            background-color: #fff;
+        }        
+
+ body { background-color: #f5f7fa; }
+    .stat-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+    .stat-icon {
+        font-size: 30px;
+        color: #0660ff;
+    }
+    .progress {
+        height: 7px;
+        border-radius: 4px;
+    }
+    .assignment-card {
+    background: #005DFF;
+    border-radius: 12px;
+    padding: 20px;
+    color: #ffffff;
+}
+
+.assignment-card h5,
+.assignment-card p,
+.assignment-card span {
+    color: #ffffff;
+}
+
+.assignment-card .badge-high {
+    background: #ff4d4d;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.assignment-card .badge-medium {
+    background: #f4c542;
+    color: #000;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.assignment-card button {
+    background: #ffffff;
+    color: #005DFF;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+    .badge-pill {
+        font-size: 12px;
+        border-radius: 50px;
+        padding: 5px 10px;
+    }
+    .performance-section {
+        background: #fff;
+        padding: 40px;
+        border-radius: 12px;
+        margin-top: 40px;
+    }
+    .achievements {
+        
+        padding: 60px 0;
+        color: #fff;
+        text-align: center;
+        backdrop-filter: brightness(50%);
+    } 
+    .time-text {
+    color: #00a12d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.class-title {
+    color: #0033CC;
+    font-weight: 600;
+}
+
+.location {
+    color: #555;
+    font-size: 13px;
+}
+.card-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.testimonial-card {
+      border: 1px solid #E0E7FF;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      background: #fff;
+    }
+    .testimonial-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+    .stars {
+      color: #4F46E5;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .faq-btn {
+      font-weight: 500;
+    }
+.footer {
+      background: #000;
+      color: #fff;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: #fff;
+    }
+    .footer .footer-logo img {
+      width: 60px;
+    }
+    .footer .footer-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer .footer-desc {
+      font-size: 0.9rem;
+      color: #ddd;
+      margin-top: 8px;
+    }
+    .footer .footer-nav h6 {
+      font-weight: 600;
+      color: #fff;
+    }
+    .footer .footer-nav li {
+      margin: 6px 0;
+    }
+    .footer .social-icons a {
+      font-size: 1.3rem;
+      margin: 0 8px;
+      color: #ccc;
+    }
+    .footer .social-icons a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      border-top: 1px solid #444;
+      margin-top: 25px;
+      padding-top: 15px;
+      font-size: 0.85rem;
+      text-align: center;
+      color: #999;
+    }
+
+        
+    

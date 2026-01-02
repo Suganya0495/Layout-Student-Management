@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css">
+<link href='fonts.googleapis.com' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" href="CSS/Base.css">
+</head>
+<body>
+<!-- Top Bar -->
+    <div class="top-bar">
+        Comprehensive student management system
+    </div>
+<!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-2">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/2.png" width="45" height="45" class="rounded-circle">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+<div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Course</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sessions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                </ul>
+                <div class="text-center">
+ <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal">
+    Register
+  </button>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="registerModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Register Free !</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <input type="email" class="form-control mb-2" placeholder="Email" value="amjaan@gmail.com" required>
+          <input type="password" class="form-control mb-3" placeholder="Password" value="password123" required>
+       <a href="Home.html" class="btn btn-primary w-100 mb-2">
+  Login
+</a><hr>
+          <p class="text-center">Sign Up Using</p>
+<div class="d-flex justify-content-center mb-3">
+            <button type="button" class="btn btn-outline-secondary me-2"><i class="bi bi-google"></i></button>
+            <button type="button" class="btn btn-outline-secondary me-2"><i class="bi bi-facebook"></i></button>
+            <button type="button" class="btn btn-outline-secondary me-2"><i class="bi bi-instagram"></i></button>
+            <button type="button" class="btn btn-outline-secondary"><i class="bi bi-twitter"></i></button>
+          </div>
+<p class="text-center small">
+            Don't have an account? <a href="#">Create New Account</a>
+          </p>
+        </form>
+      </div></div></div></div></div></div></nav>
+<!-- Hero Section -->
+    <div class="container text-center mt-3">
+        <div class="search-box d-flex justify-content-center">
+            <p class="hero-text me-5">The #1 Platform for Modern Schools</p>
+            <div class="input-group" style="max-width:450px;">
+                <span class="input-group-text bg-white border-end-0">
+                    <i class="bi bi-search"></i>
+                </span>
+                <input type="text" class="form-control border-start-0" placeholder="Search Information">
+            </div></div></div>
+    <!-- Hero Section -->
+    <section class="hero-section container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="fw-bold">Streamline Your School Management</h2>
+                <p class="mt-3">EduFlow provides an all-in-one solution to manage student data, track academic progress, and enhance communication between teachers, students, and parents.</p>
+                <div class="hero-buttons mt-4 d-flex gap-3">
+                    <a class="btn btn-primary">Go to Dashboard Now</a>
+                    <a class="btn btn-outline-primary">Enquiry ➜</a>
+                </div></div>
+<div class="col-md-6 text-center mt-4 mt-md-0">
+                <img src="images/1.png" class="img-fluid" style="max-height:300px;">
+            </div></div></section>
+<!-- Features Section -->
+    <section class="feature-section mt-3 container">
+        <div class="container text-center">
+            <h4 class="fw-bold">Powerful Features</h4>
+            <p class="mt-2">Everything you need to manage your institution effectively</p>
+<div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-person-lines-fill"></i>
+                        <h6 class="fw-bold mt-3">Student Management</h6>
+                        <p>Manage student profiles, enrollment, and personal information easily.</p>
+                    </div></div>
+<div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-journal-bookmark-fill"></i>
+                        <h6 class="fw-bold mt-3">Course Administration</h6>
+                        <p>Create and manage courses, assign instructors, track curriculum progress.</p>
+                    </div></div>
+<div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <h6 class="fw-bold mt-3">Performance Analytics</h6>
+                        <p>Track performance with detailed analytics and reporting.</p>
+                    </div></div>
+<div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-clock-history"></i>
+                        <h6 class="fw-bold mt-3">Attendance Tracking</h6>
+                        <p>Monitor attendance with real-time notifications.</p>
+                    </div></div>
+<div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-shield-lock-fill"></i>
+                        <h6 class="fw-bold mt-3">Secure & Reliable</h6>
+                        <p>Enterprise-grade security ensures data safety.</p>
+                    </div></div>
+<div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-award-fill"></i>
+                        <h6 class="fw-bold mt-3">Grade Management</h6>
+                        <p>Automated grade & report generation.</p>
+                    </div></div></div></div></section>
+        <div class="container mt-4">
+<!-- Stats Cards -->
+    <div class="row text-center g-3">
+        <div class="col-md-3">
+            <div class="stat-card">
+                <i class="bi bi-journal-bookmark stat-icon"></i>
+                <h4 class="mt-2">6</h4>
+                <p class="mb-0">Courses in Progress</p>
+                <span class="badge bg-success badge-pill mt-1">2 New</span>
+            </div></div>
+        <div class="col-md-3">
+            <div class="stat-card">
+                <i class="bi bi-bar-chart stat-icon"></i>
+                <h4 class="mt-2">85%</h4>
+                <p class="mb-0">Attendance Rate</p>
+                <span class="badge bg-secondary badge-pill mt-1">Total</span>
+            </div></div>
+        <div class="col-md-3">
+            <div class="stat-card">
+                <i class="bi bi-star stat-icon"></i>
+                <h4 class="mt-2">3.8</h4>
+                <p class="mb-0">CGPA</p>
+                <span class="badge bg-success badge-pill mt-1">+0.2</span>
+            </div> </div>
+        <div class="col-md-3">
+            <div class="stat-card">
+                <i class="bi bi-check-circle-fill stat-icon"></i>
+                <h4 class="mt-2">12</h4>
+                <p class="mb-0">Completed Tasks</p>
+                <span class="badge bg-warning text-dark badge-pill mt-1">2 Pending</span>
+            </div></div></div>
+ <!-- Course Progress + Schedule Section -->
+    <div class="row mt-5 g-4">
+<!-- Courses -->
+        <div class="col-md-6">
+            <div class="assignment-item p-3 mb-3">
+                <strong>Advanced Algorithms</strong><br>
+                <small>Prof. Sarah Jenkins - Mon, Wed 10:00 AM</small>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-primary" style="width: 75%"></div>
+                </div></div>
+<div class="assignment-item p-3 mb-3">
+                <strong>Database Systems</strong><br>
+                <small>Prof. Michael Chen - Tue, Thu 02:00 PM</small>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-primary" style="width: 75%"></div>
+                </div></div>
+<div class="assignment-item p-3">
+                <strong>User Interface Design</strong><br>
+                <small>Prof. Emily Ross - Fri 09:00 AM</small>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-primary" style="width: 75%"></div>
+                </div></div></div>
+<!-- Schedule -->
+        <div class="col-md-3">
+            <h5 class="fw-bold">Today's Schedule</h5>
+            <p class="text-success mt-3">09:00 AM - 10:30 AM<br>
+                <strong>UI Design Workshop</strong><br>
+                <small>Room 302, Design Wing</small>
+            </p>
+<p class="text-primary">09:00 AM - 10:30 AM<br>
+                <strong>Database Lab</strong><br>
+                <small>Computer Lab 4</small>
+            </p>
+<p>02:00 PM - 03:30 PM<br>
+                <strong>Lunch Break</strong><br>
+                <small>Cafeteria</small>
+            </p>
+        </div>
+<!-- Assignments Due -->
+        <div class="col-md-3">
+            <div class="assignment-card">
+    <h5>Assignments Due</h5>
+<div class="mt-3">
+        <p>Algorithm Analysis Report</p>
+        <span>Due in 2 days</span>
+        <span class="badge-high">High</span>
+    </div>
+<button class="btn w-100 mt-3">Submit now</button>
+<div class="mt-3">
+        <p>UX Case Study</p>
+        <span>Due in 2 days</span>
+        <span class="badge-medium">Medium</span>
+    </div></div></div></div>
+<!-- Academic Performance -->
+    <div class="performance-section text-center w-75 ms-5">
+        <h5 class="fw-bold">Academic Performance</h5>
+        <p>Your average grades over the last semester</p>
+        <canvas id="performanceChart"></canvas>
+ </div></div>
+<!-- Achievements Section -->
+<div class="achievements mt-5 container" style="background: url('/Layout-Student/images/16.png') center/cover no-repeat;color:black">
+    <div class="row text-center">
+        <div class="col-md-3"><h3>10K+</h3><p>Active Students</p></div>
+        <div class="col-md-3"><h3>500+</h3><p>Institutions</p></div>
+        <div class="col-md-3"><h3>98%</h3><p>Satisfaction Rate</p></div>
+        <div class="col-md-3"><h3>24/7</h3><p>Support</p></div>
+    </div></div>
+<div class="container py-5">
+<!-- Testimonials -->
+  <h2 class="text-center mb-4">What Our Users Say</h2>
+  <p class="text-center text-muted mb-5">Trusted by educational institutions worldwide</p>
+<div class="row g-4 justify-content-center">
+    <!-- Testimonial 1 -->
+    <div class="col-md-4">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <img src="images/3.png" alt="User Photo">
+        <p class="mb-2">"EduManage has transformed how we handle student data. It's intuitive, powerful, and saves us countless hours every week."</p>
+        <h6 class="fw-bold mb-0">Dr. Sarah Johnson</h6>
+        <small class="text-muted">Dean, Springfield University</small>
+      </div></div>
+<!-- Testimonial 2 -->
+    <div class="col-md-4">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <img src="images/4.png" alt="User Photo">
+        <p class="mb-2">"The attendance tracking and grade management features are game-changers. Highly recommend for any educational institution."</p>
+        <h6 class="fw-bold mb-0">Dr. Matt Henry</h6>
+        <small class="text-muted">Principal, Riverside Academy</small>
+      </div></div>
+<!-- Testimonial 3 -->
+    <div class="col-md-4">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <img src="images/5.png" alt="User Photo">
+        <p class="mb-2">"Outstanding support and constant improvements. EduManage grows with our needs and adapts to our workflow perfectly."</p>
+        <h6 class="fw-bold mb-0">Dr. James Anderson</h6>
+        <small class="text-muted">Administrator, Central College</small>
+    </div></div></div>
+  <!-- End Testimonials -->
+<!-- CTA -->
+  <div class="text-center bg-primary text-white rounded p-4 my-5">
+    <h3>Ready to Transform Your Institution?</h3>
+    <p>Join thousands of institutions already using EduManage to streamline their operations.</p>
+    <a href="#" class="btn btn-light">Get started</a>
+  </div>
+<!-- FAQ Section -->
+  <div class="accordion" id="faqAccordion">
+<!-- FAQ 1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq1Header">
+        <button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+          Q1. What is EduTrack?
+        </button>
+      </h2>
+      <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          EduTrack is an all-in-one student management system designed to help scholls,colleges and training centers manage student records,attendance,courses and community efficiently.
+        </div></div></div>
+<!-- FAQ 2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq2Header">
+        <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+          Q2. Who can use EduTrack?
+        </button>
+      </h2>
+      <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Edutrack is ideal for administrators,teachers,students and parents.Each user has a customized dashboard for their specific task.
+        </div></div></div>
+<!-- FAQ 3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq3Header">
+        <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+          Q3. Is EduTrack cloud-based?
+        </button>
+      </h2>
+      <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes — EduTrack is fully hosted on the cloud-based platform,allowing you to access data anytime,anywhere,securely.
+        </div></div></div>
+<!-- FAQ 4 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="faq4Header">
+        <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+          Q4. Can I track attendance and grades online?
+        </button>
+      </h2>
+      <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Absolutely — attendance and grades can be managed online via dashboard ...
+        </div></div></div></div></div>
+<footer class="footer">
+  <div class="container">
+    <div class="row align-items-start">
+<!-- Logo + Description -->
+      <div class="col-lg-3 col-md-6 mb-4 d-flex align-items-start">
+        <div class="footer-logo me-2">
+          <img src="images/2.png" alt="EduManage Logo">
+        </div>
+        <div>
+          <div class="footer-title">EduManage</div>
+          <div class="footer-desc">
+            Modern student management system for educational institutions.
+          </div></div></div>
+<!-- Navigation Columns -->
+      <div class="col-lg-3 col-md-6 mb-4 footer-nav">
+        <h6>Home</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Event</a></li>
+        </ul>
+      </div>
+<div class="col-lg-3 col-md-6 mb-4 footer-nav">
+        <h6>Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+<!-- Social Icons -->
+      <div class="col-lg-3 col-md-6 mb-4 text-lg-end text-md-start">
+        <h6 class="me-5">Follow Us On :</h6>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-google"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </div></div></div>
+<div class="footer-bottom">
+      © 2025 EduManage. All rights reserved.
+    </div></div></footer>
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<canvas id="performanceChart" style="width:100%; height:300px;"></canvas>
+<script>
+const ctx = document.getElementById('performanceChart').getContext('2d');
+new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Sem 1', 'Sem 2', 'Sem 3', 'Sem 4', 'Sem 5'],
+        datasets: [{
+            label: 'Performance',
+            data: [82, 86, 80, 90, 88],
+            borderWidth: 3,
+            tension: 0.4,
+            fill: false,  
+            borderColor: '#005dff',
+            pointBackgroundColor: '#005dff',
+            pointRadius: 5
+        }]
+    },
+    options: {
+        plugins: {
+            legend: { display: false }
+        },
+        scales: {
+            y: {
+                min: 70,
+                max: 95,
+                grid: { color: '#eee' }
+            },
+            x: {
+                grid: { display: false }
+            }
+        }
+    }
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.js"></script>
+</body>
+</html>

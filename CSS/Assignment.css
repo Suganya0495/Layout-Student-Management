@@ -1,0 +1,352 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+}
+/* 1. LOOP COLOR CHANGE FOR TITLE BAR */
+.title-bar {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    animation: titleColor 3s infinite alternate;
+}
+@keyframes titleColor {
+    0% { background-color: #0044ff; }
+    100% { background-color: #000000; }
+}
+.carousel-item img {
+    width: 100%;
+    height: 400px; /* Set a fixed height for all images */
+    object-fit: cover; /* Maintain aspect ratio without layout shift */
+}
+/* Navbar */
+.navbar {
+    background-color: black;
+}
+/* Force Active Menu Style */
+.navbar-nav .nav-link.active {
+    background-color: #0066ff !important;
+    color: #ffffff !important;
+    padding: 6px 18px !important;
+    border-radius: 20px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 0 8px rgba(0, 102, 255, 0.6);
+}
+/* Normal Links */
+.navbar-nav .nav-link {
+    color: #bdbdbd !important;
+    transition: 0.2s ease-in-out;
+}
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+}
+/* Keep modal always above everything */
+/* Keep the backdrop slightly dark */
+.modal-backdrop.show {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+    opacity: 1 !important;
+}
+
+/* Modal box UI */
+#profileModal .modal-content {
+    background-color: #ffffff !important;
+    opacity: 1 !important;
+    border-radius: 12px !important;
+    z-index: 99999 !important;
+}
+
+/* Ensuring modal is above everything */
+#profileModal {
+    z-index: 999999 !important;
+}
+
+/* Fix so Navbar items stay visible */
+.navbar, .navbar * {
+    z-index: 100000 !important;
+}
+/* Popup Box */
+#notifyBox {
+    display: none;
+    background-color: #0044ff;
+    padding: 15px;
+    color: white;
+    border-radius: 10px;
+    width: 450px;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    z-index: 1000;
+    animation: textColorLoop 2s infinite alternate;
+}
+/* 2. LOOP COLOR CHANGE FOR POPUP TEXT */
+@keyframes textColorLoop {
+    0% { color: #ffffff; }
+    100% { color: #000000; }
+}
+
+/* Notification Icon */
+.notify-icon {
+    cursor: pointer;
+}
+.navbar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+        background: #000;
+        position: relative;
+        z-index: 100;
+    }
+
+    .nav-center {
+        margin: 0 auto;
+    }
+
+    .nav-center a {
+        color: white;
+        margin: 0 12px;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    label[for="notifyToggle"] {
+        cursor: pointer;
+        font-size: 20px;
+        color: white;
+        margin-left: 20px;
+    }
+
+    #notifyToggle {
+        display: none;
+    }
+
+    /* Notification Box */
+    .notification-box {
+        width: 40%;
+        background: #007BFF;
+        padding: 15px;
+        border-radius: 10px;
+        position: absolute;
+        top: 60px;
+        right: 70px;
+        display: none;
+        animation: fadeIn .4s;
+    }
+
+    #notifyToggle:checked ~ .notification-box {
+        display: block;
+    }
+
+    /* Close Button */
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 12px;
+        cursor: pointer;
+        font-size: 22px;
+        color: black;
+        font-weight: bold;
+    }
+
+    /* Close using checkbox */
+    #notifyToggle:checked + .notification-box .close-btn {
+        display: block;
+    }
+
+    /* Blinking text color */
+    .blink-text {
+        animation: blinkColor 2s infinite alternate;
+    }
+
+    @keyframes blinkColor {
+        0% { color: white; }
+        100% { color: black; }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+.footer {
+      background: #000;
+      color: #fff;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: #fff;
+    }
+    .footer .footer-logo img {
+      width: 60px;
+    }
+    .footer .footer-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer .footer-desc {
+      font-size: 0.9rem;
+      color: #ddd;
+      margin-top: 8px;
+    }
+    .footer .footer-nav h6 {
+      font-weight: 600;
+      color: #fff;
+    }
+    .footer .footer-nav li {
+      margin: 6px 0;
+    }
+    .footer .social-icons a {
+      font-size: 1.3rem;
+      margin: 0 8px;
+      color: #ccc;
+    }
+    .footer .social-icons a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      border-top: 1px solid #444;
+      margin-top: 25px;
+      padding-top: 15px;
+      font-size: 0.85rem;
+      text-align: center;
+      color: #999;
+    }
+
+.sidebar {
+      min-height: 50vh;
+      background-color: #ffffff;
+      border-right: 1px solid #e4e6ef;
+    }
+    .sidebar .nav-link {
+      color: #555;
+      border-radius: 999px;
+      padding: .55rem 1rem;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+    }
+    .sidebar .nav-link.active {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+    .sidebar .nav-link i {
+      font-size: 1rem;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #0d6efd;
+    }
+    .content-header h4 {
+      margin-bottom: 0;
+      font-weight: 600;
+    }
+    .card-assignment {
+      border-radius: 1rem;
+      border: none;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+      background-color: #ffffff;
+    }
+    .badge-pill {
+      border-radius: 999px;
+      font-size: 0.7rem;
+      padding: .35rem .7rem;
+    }
+    .badge-danger-soft {
+      background-color: #ffe3e3;
+      color: #d63333;
+    }
+    .badge-warning-soft {
+      background-color: #fff4d5;
+      color: #b8860b;
+    }
+    .badge-success-soft {
+      background-color: #daf5e9;
+      color: #198754;
+    }
+    .btn-soft-dark {
+      background-color: #111827;
+      color: #fff;
+      border-radius: 999px;
+      padding-inline: 1.5rem;
+      font-size: 0.85rem;
+    }
+    .btn-soft-outline {
+      border-radius: 999px;
+      padding-inline: 1.5rem;
+      font-size: 0.85rem;
+    }
+    .assignment-time {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+    .assignment-meta {
+      font-size: 0.78rem;
+      color: #6b7280;
+    }
+    .right-panel {
+      border-radius: 1rem;
+      background-color: #ffffff;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+      padding: 1.25rem 1.5rem;
+    }
+    .report-gauge {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 12px solid #e5e7eb;
+      position: relative;
+      margin-inline: auto;
+      box-sizing: border-box;
+    }
+    .report-gauge::before {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border-radius: 50%;
+      border-top: 12px solid #22c55e;
+      border-right: 12px solid #facc15;
+      border-bottom: 12px solid #ef4444;
+      border-left: 12px solid transparent;
+      transform: rotate(40deg);
+    }
+    .report-gauge span {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .bar {
+      width: 18px;
+      border-radius: 999px;
+    }
+    .bar-green { background-color: #16a34a; }
+    .bar-yellow { background-color: #eab308; }
+    .bar-red   { background-color: #ef4444; }
+    .avatar-sm {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #0d6efd;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .logout-btn {
+      border-radius: 999px;
+      font-size: 0.85rem;
+      padding: .45rem 1.25rem;
+    }    
